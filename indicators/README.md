@@ -6,7 +6,7 @@ A collection of utility indicators for NinjaTrader 8 focused on time/session awa
 
 ### Manual follow indicators
 
-Four indicator-only downloads. Each marks a setup on a 1-minute NQ chart and prices an entry,
+Five indicator-only downloads. Each marks a setup on a 1-minute NQ chart and prices an entry,
 a stop and a target; none of them places an order. The strategy versions that used to ship with
 them were withdrawn because automated trading is no longer allowed on evaluation accounts.
 
@@ -25,6 +25,10 @@ disarms that direction until price trades back through the channel midpoint.
 #### Ichimoku Follow  (IchimokuFollow.zip)
 A Tenkan/Kijun cross on a 7/22/44 cloud, taken only when price is already outside the cloud. Presets:
 Asian, European, US (same rules, different hours) and Custom. The cloud is plotted and shaded.
+
+#### EMA Pullback Follow  (EmaPullbackFollow.zip)
+A 9/20 EMA cross on the right side of the 200 EMA, with a limit at the 9 EMA that can rest for up to 20
+bars. Presets: Geo US (40 point stop and target) and Standard US (ATR stop), plus Custom. Use the ETH template.
 
 **Notes:**
 - Every indicator is a rule set to study, not a prediction. No edge is claimed.

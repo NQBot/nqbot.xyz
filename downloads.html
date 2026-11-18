@@ -594,6 +594,42 @@
                     </div>
                 </div>
 
+                <!-- EMA Pullback Follow -->
+                <div class="indicator-card" id="emapullbackfollow">
+                    <div class="card-content">
+                        <h3>EMA Pullback Follow <span class="addon-badge">Indicator</span></h3>
+                        <p class="tagline">"The cross counts only on the right side of the 200 EMA - and you wait for the pullback."</p>
+                        <p>Marks a 9/20 EMA cross that agrees with the 200 EMA - a long only above it, a short only below - and prices a limit at the 9 EMA of the cross bar, with a stop and a target. The panel says what it is waiting for and why a cross was skipped. It places no orders - you do.</p>
+                        <ul class="features">
+                            <li>The 9, 20 and 200 EMAs are plotted; a cross on the wrong side of the 200 EMA is skipped and the panel tells you so</li>
+                            <li>Entry is a limit at the 9 EMA of the cross bar, fixed on that bar and resting for up to 20 bars - dropped early if the 9 and 20 cross back the other way or the entry window closes</li>
+                            <li>Two presets with identical entry rules and different brackets - Geo US (09:45-15:30 ET, 40 point stop and 40 point target) and Standard US (ATR stop between 15 and 40 points, 1R target) - plus your own settings</li>
+                            <li>Entry, stop and target are also plots, so you can read them in the Data Box or use them as an input to another indicator or alert</li>
+                            <li>Tracks a simulated trade with deliberately pessimistic assumptions - only the stop is checked on the fill bar, ambiguous bars count as stops</li>
+                        </ul>
+                        <a href="indicators/EmaPullbackFollow.zip" class="download-btn">Download EMA Pullback Follow</a>
+                        <button type="button" class="expand-btn" data-expand-target="emapullbackfollow-details" aria-controls="emapullbackfollow-details" aria-expanded="false">Read More</button>
+                        <div id="emapullbackfollow-details" class="expanded-description" aria-hidden="true">
+                            <h4>What it does not do</h4>
+                            <p>It places no orders and it is not automated: you place every order yourself. It is not a prediction and not advice. We have not shown that these entry rules have a reliable edge. The wide-stop, 1R bracket in the default preset suits the drawdown rules of an evaluation account; in our own tests that kind of bracket sits close to what a coin flip would give, so do not read the setup as predictive. The simulated outcomes it draws on your chart are a model of what the rules would have done, not a record of any trade anyone took. They count a touch of your limit as a fill, and a real fill can be worse.</p>
+                            <h4>Expect a lot of setups</h4>
+                            <p>A cross happens often, so costs and the orders you miss matter a great deal. Often a good share of setups never come back to the limit and are simply skipped - not chasing is the design, not a missed trade.</p>
+                            <h4>Requirements</h4>
+                            <ul>
+                                <li>NQ or MNQ on a <strong>1-minute</strong> chart, ETH session template</li>
+                                <li>NinjaTrader set to <strong>US Eastern</strong> - every session hour in the package is Eastern</li>
+                                <li>About 205 bars of history before the first signal</li>
+                            </ul>
+                            <div class="who-for">
+                                <span>Manual Execution</span>
+                                <span>Trend Followers</span>
+                                <span>EMA Traders</span>
+                                <span>Rule Study</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
 
             </div>
         </section>
