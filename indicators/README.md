@@ -28,7 +28,8 @@ Asian, European, US (same rules, different hours) and Custom. The cloud is plott
 
 #### EMA Pullback Follow  (EmaPullbackFollow.zip)
 A 9/20 EMA cross on the right side of the 200 EMA, with a limit at the 9 EMA that can rest for up to 20
-bars. Presets: Geo US (40 point stop and target) and Standard US (ATR stop), plus Custom. Use the ETH template.
+bars. Presets: Geo US and Geo EU (40 point stop and target), Standard US (ATR stop, 1R) and Standard EU
+(ATR stop, target 3 times the stop), plus Custom. Use the ETH template.
 
 **Notes:**
 - Every indicator is a rule set to study, not a prediction. No edge is claimed.
