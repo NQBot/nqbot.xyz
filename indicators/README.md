@@ -6,7 +6,7 @@ A collection of utility indicators for NinjaTrader 8 focused on time/session awa
 
 ### Manual follow indicators
 
-Five indicator-only downloads. Each marks a setup on a 1-minute NQ chart and prices an entry,
+Six indicator-only downloads. Each marks a setup on a 1-minute NQ chart and prices an entry,
 a stop and a target; none of them places an order. The strategy versions that used to ship with
 them were withdrawn because automated trading is no longer allowed on evaluation accounts.
 
@@ -30,6 +30,11 @@ Asian, European, US (same rules, different hours) and Custom. The cloud is plott
 A 9/20 EMA cross on the right side of the 200 EMA, with a limit at the 9 EMA that can rest for up to 20
 bars. Presets: Geo US and Geo EU (40 point stop and target), Standard US (ATR stop, 1R) and Standard EU
 (ATR stop, target 3 times the stop), plus Custom. Use the ETH template.
+
+#### Momentum PM Follow  (MomentumPmFollow.zip)
+An afternoon momentum burst (three bars of one colour moving 12 points or more), a short pullback and the move
+resuming, between 12:05 and 15:30 ET, entered at market with a 40 point stop and an 80 point target. One call a
+day at most. Use the ETH template.
 
 **Notes:**
 - Every indicator is a rule set to study, not a prediction. No edge is claimed.

@@ -630,6 +630,42 @@
                     </div>
                 </div>
 
+                <!-- Momentum PM Follow -->
+                <div class="indicator-card" id="momentumpmfollow">
+                    <div class="card-content">
+                        <h3>Momentum PM Follow <span class="addon-badge">Indicator</span></h3>
+                        <p class="tagline">"Wait for the burst, wait for the pullback, and act when the move resumes."</p>
+                        <p>Watches the US afternoon (12:05-15:30 ET) for three bars in a row of one colour that move at least 12 points, a short pullback, and the move resuming. When it does, it calls the entry at market and prices a 40 point stop and an 80 point target. The panel says what it is waiting for and why a setup was dropped. It places no orders - you do.</p>
+                        <ul class="features">
+                            <li>The burst is three up or three down bars moving 12 points or more; the pullback may last up to 3 more bars and give back at most 40% of the burst; a bar that closes back in the burst's direction is the call</li>
+                            <li>Entry is at market as the call bar closes, with a fixed 40 point stop and 80 point target from your fill - no ATR scaling</li>
+                            <li>At most one call a day, none after 15:30 ET; a trade still open at 15:45 ET (or at the session close on an early-close day) is closed in the simulation</li>
+                            <li>Entry, stop and target are also plots, so you can read them in the Data Box or use them as an input to another indicator or alert</li>
+                            <li>Tracks a simulated trade from the next bar's open; a bar that touches both the stop and the target counts as a stop</li>
+                        </ul>
+                        <a href="indicators/MomentumPmFollow.zip" class="download-btn">Download Momentum PM Follow</a>
+                        <button type="button" class="expand-btn" data-expand-target="momentumpmfollow-details" aria-controls="momentumpmfollow-details" aria-expanded="false">Read More</button>
+                        <div id="momentumpmfollow-details" class="expanded-description" aria-hidden="true">
+                            <h4>What it does not do</h4>
+                            <p>It places no orders and it is not automated: you place every order yourself. It is not a prediction and not advice. We have not shown that this rule has a reliable edge. In our own tests on 1-minute NQ data (2020 to mid-2025, one contract) the call did no better per trade than simply buying at 12:05 with the same stop and target; the average trade was worth a point or two, which costs and slippage can erase, and the first half of 2025 lost. The simulated outcomes it draws on your chart are a model of what the rule would have done, not a record of any trade anyone took. They include no slippage and no commission, and a market order fills wherever the market gives it to you.</p>
+                            <h4>Expect more stops than targets</h4>
+                            <p>In those tests roughly half of the trades hit the 40 point stop and about a quarter reached the 80 point target; losing runs of 8 and 9 in a row happened, and the deepest drawdown at one NQ contract was about $18,000. A call came on roughly 9 sessions in 10, with the middle call time around 12:40 ET.</p>
+                            <h4>Requirements</h4>
+                            <ul>
+                                <li>NQ or MNQ on a <strong>1-minute</strong> chart, ETH session template</li>
+                                <li>NinjaTrader set to <strong>US Eastern</strong> - every session hour in the package is Eastern</li>
+                                <li>No warmup beyond the five bars of the window</li>
+                            </ul>
+                            <div class="who-for">
+                                <span>Manual Execution</span>
+                                <span>Momentum Traders</span>
+                                <span>Afternoon Session</span>
+                                <span>Rule Study</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
 
             </div>
         </section>
