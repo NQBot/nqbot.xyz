@@ -166,10 +166,12 @@ Before importing a ZIP, verify its SHA-256 digest against the repository's
 
 | Setting | Description |
 |---------|-------------|
-| Instrument | Symbol to download |
-| Start/End Date | Date range for data |
-| Output Path | Folder for CSV files |
-| Data Type | Minute or Tick data |
+| Days Back | 1 to 365 calendar days before the export starts. Default 365. |
+| Chunk Days | 1 to 90 days per request. Default 30. Smaller chunks can help with provider limits. |
+| Include Minutes | Export 1, 5 or 15 minute bars to an OHLCV file. |
+| Include Ticks | Export individual ticks to a separate price and volume file. |
+| Output Folder | Destination for the CSV files. Both filenames use the same date range. |
+| Append to Files | Off by default. Appending an overlapping export can duplicate rows. |
 
 ---
 

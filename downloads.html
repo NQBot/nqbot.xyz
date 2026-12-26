@@ -865,10 +865,10 @@
                         <p>A data pipeline component that extracts historical minute and tick data directly from NinjaTrader's data engine to clean, analysis-ready CSV files.</p>
                         <ul class="features">
                             <li>Downloads minute bars (1m/5m/15m) and tick data via official BarsRequest API</li>
-                            <li>Chunked, throttled requests - safely pull months or years of data</li>
+                            <li>Set Days Back to 1&ndash;365 calendar days. Available history depends on your data provider.</li>
                             <li>Clean CSV output: Unix timestamps (ms), ISO-8601, OHLCV</li>
-                            <li>Respects instrument trading hours, prevents phantom bars</li>
-                            <li>Thread-safe file writing, automatic retry tolerance</li>
+                            <li>Uses your selected trading hours or the instrument default</li>
+                            <li>Downloads one chunk at a time and reports failed requests</li>
                         </ul>
                         <a href="indicators/PFHistoricaldownloader.zip" class="download-btn">Download HistoricalDownloader</a>
                         <button type="button" class="expand-btn" data-expand-target="downloader-details" aria-controls="downloader-details" aria-expanded="false">Read More</button>
